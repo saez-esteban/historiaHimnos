@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Historia del Himno</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/styleHimnoSolo.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/images/logo_historiaHimnos_byn_sinFondo.png">
+
+</head>
+
+<body class="site-bg">
+
+  <!-- HEADER -->
+  <div id="header"></div>
+
+
+  <!-- CONTENIDO -->
+  <main class="container narrow">
+
+    <article class="himno-page">
+
+      <!-- Imagen principal -->
+      <div id="himno-imagen" class="himno-hero"></div>
+
+      <!-- Títulos -->
+
+      <h1 id="himno-titulo" class="himno-title"></h1>
+
+      <section class="himno-historia">
+
+        <aside class="himno-aside himno-ficha">
+          <h3 class="aside-title">Detalles</h3>
+
+          <p class="aside-text">
+            <strong>Titulo Original:</strong>
+            <span id="himno-titulo-original"></span>
+          </p>
+
+          <p class="aside-text">
+            <strong>Autor:</strong>
+            <span id="himno-autor"></span>
+          </p>
+
+          <p class="aside-text">
+            <strong>Compositor:</strong>
+            <span id="himno-compositor"></span>
+          </p>
+
+          <p class="aside-text">
+            <strong>Año de publicación:</strong>
+            <span id="himno-anio"></span>
+          </p>
+
+        </aside>
+
+        <div id="himno-historia" class="himno-content">
+          <!-- historia completa desde el js -->
+        </div>
+
+      </section>
+
+      <!-- LETRAS -->
+      <section class="himno-letras">
+        <h2 class="himno-section-title">Letra del himno</h2>
+
+        <div id="letras-himno" class="letras-grid">
+          <!-- columnas generadas desde JS -->
+        </div>
+      </section>
+    </article>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <div id="footer"></div>
+
+  <!-- Scripts -->
+  <script src="assets/data/letra_himnos.js"></script>
+  <script src="assets/data/himnos.js"></script>
+  <script src="assets/js/himno.js"></script>
+  <script src="assets/js/include.js"></script>
+  <script src="assets/data/letra_himnos.js"></script>
+</body>
+
+</html>

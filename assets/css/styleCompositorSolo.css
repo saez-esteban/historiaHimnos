@@ -1,0 +1,74 @@
+
+/*ELEMENTOS PARA LA LISTA DE HIMNOS POR AUTOR*/
+.himnos-lista {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .himnos-lista li {
+    margin-bottom: 0.75rem;
+  }
+  
+  .himnos-lista a {
+    text-decoration: none;
+    font-weight: 600;
+    color:#3a3b3e;
+    transition: color 0.2s ease;
+  }
+  
+  .himnos-lista a:hover {
+    color: var(--primary);
+  }
+  
+  .himnos-lista {
+    font-size: 0.95rem;
+    color: #4d4e50;
+    margin-left: 0.5rem;
+  }
+  
+ /* Edad Compositor (años) */
+     
+ .compositor-edad {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0.5rem 1rem;
+    color: #585858;
+    margin-left: 1.8rem;
+  }
+
+  .compositor-imagen {
+    width: 230px; /* Tamaño del cuadrado */
+    height: 230px;
+    flex-shrink: 0; /* Evita que la imagen se encoja */
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px; /* Opcional: esquinas redondeadas */
+    /*border: 2px solid #221c07;*/
+  }
+
+  .compositor-info {
+    margin: 1rem;
+    flex: 1;
+  }
+
+  .compositor-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  @media (max-width: 768px) {
+
+  .compositor-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .compositor-imagen {
+    width: 180px;
+    height: 180px;
+  }
+}

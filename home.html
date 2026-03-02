@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>historiaHimnos</title>
+    <!-- Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,700;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script
+        id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { primary: "#e7a52a", "background-light": "#c4c4c4", "background-dark": "#211b11" }, 
+        fontFamily: { display: "Be Vietnam Pro" }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" } } } };</script>
+    <style>
+        body {
+            font-family: 'Noto Serif', serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-[#111318] dark:text-gray-100 min-h-screen">
+    <div class="layout-container flex h-full grow flex-col">
+        <!-- Top Navigation Bar -->
+        <header
+            class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-800 px-10 py-4 bg-background-light dark:bg-background-dark">
+            <div class="flex items-center gap-3 text-primary">
+                <div class="size-8">
+                    <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z">
+                        </path>
+                    </svg>
+                </div>
+                <h2 class="text-[#111318] dark:text-white text-xl font-bold leading-tight tracking-tight font-display">
+                    Historia de himnos clásicos</h2>
+            </div>
+            <nav class="flex flex-1 justify-end gap-8">
+                <div class="hidden md:flex items-center gap-9">
+                    <a class="text-[#111318] dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors"
+                        href="#">Nosotros</a>
+                </div>
+                <div class="flex gap-2">
+                    <!--<button
+                        class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold tracking-wide shadow-md hover:bg-primary/90 transition-all">
+                          <span>Sign-in</span> 
+                    </button>-->
+                    <button
+                        class="flex items-center justify-center rounded-lg h-10 w-10 bg-gray-100 dark:bg-gray-800 text-[#111318] dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+                        <span class="material-symbols-outlined">search</span>
+                    </button>
+                    <button
+                        class="flex items-center justify-center rounded-lg h-10 w-10 bg-gray-100 dark:bg-gray-800 text-[#111318] dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+            </nav>
+        </header>
+        <main class="max-w-[1200px] mx-auto w-full px-4 md:px-10 py-10">
+            <!-- Seccion: Himno del día -->
+            <div
+                class="relative overflow-hidden rounded-xl bg-white dark:bg-gray-900 shadow-sm border border-gray-100 dark:border-gray-800 mb-12">
+                <div class="flex flex-col md:flex-row items-stretch">
+                    <div class="w-full md:w-1/2 aspect-video bg-center bg-no-repeat bg-cover"
+                        data-alt="Vintage photograph of a choir in a historic stone cathedral"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAs8KxMnVv8vAVdO7cl2aEQoUiC-n6YAh9S4I2HVQPiKsW5eZkgN8GqzUpfTioy6WvKYE_ZjaCycg4WGKaT394AtoT2zd3210AWcJdVQcDG7IfEhMqBTVG_AUPx85_xc4Ub-H-tkzuXH5x6FH6wvaUs8eKph1F5IvnGIRv9OJ-NuuHemZrPW9YJZ70-OsH_ImaKAbjAgAM51IX9_GXT3avi45tYxAPxEBO9bg5s7Swu5CkjKcHxl_krUfCn9L9L-tcujqs8aTsDWEsh");'>
+                    </div>
+                    <div class="w-full md:w-1/2 p-8 md:p-12 flex flex-col justify-center gap-6">
+                        <div class="flex flex-col gap-3">
+                            <span class="text-primary text-xs font-bold uppercase tracking-widest">Himno del día</span>
+                            <h1
+                                class="text-[#111318] dark:text-white text-4xl font-bold leading-tight font-display italic">
+                                Grande es tu fidelidad
+                            </h1>
+                            <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed">
+                                Discover the story behind Thomas Chisholm's 1923 masterpiece. A testament to God's
+                                unchanging nature through the trials of life, written not out of crisis, but out of
+                                daily realization of grace.
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <button
+                                class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary text-white text-base font-bold shadow-lg hover:translate-y-[-1px] transition-all">
+                                <span>Read Story</span>
+                            </button>
+                            <button
+                                class="flex items-center justify-center rounded-lg h-12 w-12 border border-gray-200 dark:border-gray-700 text-primary hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+                                <span class="material-symbols-outlined">play_arrow</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Search & Filters -->
+            <div class="flex flex-col gap-4 mb-12">
+                <div
+                    class="px-4 py-3 bg-white dark:bg-gray-900 rounded-xl border border-gray-100 dark:border-gray-800 shadow-sm">
+                    <label class="flex items-center w-full h-14">
+                        <span class="text-gray-400 px-4 material-symbols-outlined">search</span>
+                        <input
+                            class="w-full bg-transparent border-none focus:ring-0 text-[#111318] dark:text-white placeholder:text-gray-400 text-lg font-display"
+                            placeholder="Search by hymn title, author, or lyrics..." value="" />
+                    </label>
+                </div>
+                <div class="flex gap-3 px-2 flex-wrap">
+                    <button
+                        class="flex h-10 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 px-5 hover:border-primary transition-all group">
+                        <p class="text-gray-700 dark:text-gray-300 text-sm font-medium group-hover:text-primary">Era</p>
+                        <span
+                            class="text-gray-400 group-hover:text-primary material-symbols-outlined text-sm">keyboard_arrow_down</span>
+                    </button>
+                    <button
+                        class="flex h-10 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 px-5 hover:border-primary transition-all group">
+                        <p class="text-gray-700 dark:text-gray-300 text-sm font-medium group-hover:text-primary">Theme
+                        </p>
+                        <span
+                            class="text-gray-400 group-hover:text-primary material-symbols-outlined text-sm">keyboard_arrow_down</span>
+                    </button>
+                    <button
+                        class="flex h-10 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 px-5 hover:border-primary transition-all group">
+                        <p class="text-gray-700 dark:text-gray-300 text-sm font-medium group-hover:text-primary">Author
+                        </p>
+                        <span
+                            class="text-gray-400 group-hover:text-primary material-symbols-outlined text-sm">keyboard_arrow_down</span>
+                    </button>
+                    <button
+                        class="flex h-10 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 px-5 hover:border-primary transition-all group">
+                        <p class="text-gray-700 dark:text-gray-300 text-sm font-medium group-hover:text-primary">Meter
+                        </p>
+                        <span
+                            class="text-gray-400 group-hover:text-primary material-symbols-outlined text-sm">keyboard_arrow_down</span>
+                    </button>
+                </div>
+            </div>
+            <!-- Historical Eras Section -->
+            <section class="mb-16">
+                <div class="flex items-center justify-between mb-8 px-2">
+                    <h2 class="text-[#111318] dark:text-white text-3xl font-bold font-display tracking-tight">Explore
+                        Historical Eras</h2>
+                    <a class="text-primary font-bold text-sm uppercase tracking-widest hover:underline" href="#">View
+                        Timeline</a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Era Card 1 -->
+                    <div
+                        class="group cursor-pointer flex flex-col bg-white dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 hover:shadow-xl transition-all duration-300">
+                        <div class="h-56 w-full overflow-hidden">
+                            <div class="h-full w-full bg-center bg-cover transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Illustration of the 16th century Protestant Reformation"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAkWF7e1fbVh9jVbPMoeVpNEyFsloawb-2vNBv2g1wwMFMw91ZHvO9Q4fdbNgr-WBR8LfbOXObcMIorNR87ShQTxSF_tF6g6eYfB31MgIF25CkizErl3p422qVIZ-qGgj1N58Si5zG-lKRKFbQZkaJpObo2rt2Z83J9QOwB5b7UDS-D-6ONUA5uabxSIWOlgfZOKl21yGft9tnuwGRFyXKGsQ-yuui38mK5mcV9NToXJjxvRyC7Y_zn9eRvurOUHctvsPixHgggfsA8");'>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-primary text-xs font-bold uppercase tracking-widest">1517 – 1648</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 font-display">The Reformation</h3>
+                            <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                                Martin Luther and John Calvin's radical shift back to congregational singing and
+                                vernacular hymns.
+                            </p>
+                            <div class="flex items-center text-primary text-sm font-bold gap-2">
+                                <span>Explore Era</span>
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Era Card 2 -->
+                    <div
+                        class="group cursor-pointer flex flex-col bg-white dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 hover:shadow-xl transition-all duration-300">
+                        <div class="h-56 w-full overflow-hidden">
+                            <div class="h-full w-full bg-center bg-cover transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Antique candlelit desk with parchment and quill"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD1YNLH12eR_Gdkfnh7g1ucyxcuL2sjqAQVZd7Pad0QL0n6ahX4Q4btnVXuifkYZJTaME-naqbvg3NhRDdFESmh25cgB0jm1kiRiNELzZ25wd2lkCsnginYlgP50RpGm9_y2Oklc6Ajkfak7-aG4TGjdKsEofLxkRYpdwSQ8jZhD7q_CXXA8pqJu956d9hEIhLEdObMVJmlckKtbI4PYONB7cEtGBoAQQ_Uep5auXdVwRsN_1TR7ErmWZboQEGEe1IC1rJnECtFIkDz");'>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-primary text-xs font-bold uppercase tracking-widest">1730 – 1790</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 font-display">The Great Awakening</h3>
+                            <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                                The era of Wesley, Watts, and Whitefield. Emotional resonance meets theological depth in
+                                hymnody.
+                            </p>
+                            <div class="flex items-center text-primary text-sm font-bold gap-2">
+                                <span>Explore Era</span>
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Era Card 3 -->
+                    <div
+                        class="group cursor-pointer flex flex-col bg-white dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 hover:shadow-xl transition-all duration-300">
+                        <div class="h-56 w-full overflow-hidden">
+                            <div class="h-full w-full bg-center bg-cover transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Modern sheet music on a sleek dark piano"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAD9ojH72mr1mM8Xpg1_0-eiJXz5VUeLGmlLheh5THqO3nNEK7uFKk8RDnqDf63R4UeHMmsBwDujLrsUNtqYp4nCRi7AWg5lcVljZwzYFIqbmHGGmQ2_PUM4y3HSx767AZLUqdy5sCeHwCLq9Qs7E6JVL-BMLofabSGbxb1hKoqefMdxYfh4jCUFRopkvrQArTHGMfsrqeCFhNAHAZpLPzEZQhTc6VMCl2_a6xa6WOd-yKtmeibcKYa9C3HlQu1PByhD-LHs4_eb-Pq");'>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-primary text-xs font-bold uppercase tracking-widest">1950 – Present</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 font-display">Modern Classics</h3>
+                            <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                                From the hymns of the mid-20th century to the global worship movements of today.
+                            </p>
+                            <div class="flex items-center text-primary text-sm font-bold gap-2">
+                                <span>Explore Era</span>
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Curated Collection -->
+            <section class="mb-12">
+                <div
+                    class="bg-primary/5 dark:bg-primary/10 rounded-2xl p-10 flex flex-col md:flex-row items-center gap-10">
+                    <div class="flex-1">
+                        <h2 class="text-2xl font-bold font-display mb-4">Discover a Random Hymn</h2>
+                        <p class="text-gray-600 dark:text-gray-400 mb-6 max-w-lg">
+                            Can't decide where to start? Let the spirit of history guide you. Discover a hidden gem from
+                            our database of over 5,000 hymn histories.
+                        </p>
+                        <button
+                            class="bg-primary text-white font-bold py-3 px-8 rounded-lg shadow-md hover:shadow-lg transition-all">
+                            Surprise Me
+                        </button>
+                    </div>
+                    <div class="flex-shrink-0 grid grid-cols-2 gap-4">
+                        <div
+                            class="w-32 h-40 bg-white dark:bg-gray-800 rounded-lg shadow-sm rotate-[-3deg] border border-gray-200 p-3">
+                            <div class="w-full h-2/3 bg-gray-100 dark:bg-gray-700 rounded mb-2"></div>
+                            <div class="h-2 w-full bg-gray-100 dark:bg-gray-700 rounded mb-1"></div>
+                            <div class="h-2 w-2/3 bg-gray-100 dark:bg-gray-700 rounded"></div>
+                        </div>
+                        <div
+                            class="w-32 h-40 bg-white dark:bg-gray-800 rounded-lg shadow-sm rotate-[5deg] border border-gray-200 p-3">
+                            <div class="w-full h-2/3 bg-gray-100 dark:bg-gray-700 rounded mb-2"></div>
+                            <div class="h-2 w-full bg-gray-100 dark:bg-gray-700 rounded mb-1"></div>
+                            <div class="h-2 w-2/3 bg-gray-100 dark:bg-gray-700 rounded"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 py-12">
+            <div class="max-w-[1200px] mx-auto px-10 grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-2 text-primary mb-6">
+                        <span class="material-symbols-outlined">auto_stories</span>
+                        <h3 class="text-xl font-bold font-display text-[#111318] dark:text-white">Hymn History</h3>
+                    </div>
+                    <p class="text-gray-500 text-sm leading-relaxed max-w-sm">
+                        Preserving the rich tapestry of Christian worship by documenting the stories, lives, and
+                        theology behind the songs that have shaped faith for centuries.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm uppercase tracking-widest mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-sm text-gray-500">
+                        <li><a class="hover:text-primary transition-colors" href="#">Digital Archive</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Author Database</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Song Index</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Contributor Portal</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm uppercase tracking-widest mb-6">Support</h4>
+                    <ul class="space-y-4 text-sm text-gray-500">
+                        <li><a class="hover:text-primary transition-colors" href="#">About the Project</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Donate to Archive</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Contact Us</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="max-w-[1200px] mx-auto px-10 mt-12 pt-8 border-t border-gray-100 dark:border-gray-800 text-center text-xs text-gray-400">
+                © 2024 Hymn History Project. Dedicated to the glory of God and the edification of His church.
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

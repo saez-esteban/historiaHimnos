@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Historia del Himno</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/styleHimnoSolo.css" />
+  <link rel="stylesheet" href="assets/css/styleCompositorSolo.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/images/logo_historiaHimnos_byn_sinFondo.png">
+
+</head>
+
+<body class="site-bg">
+
+  <!-- HEADER -->
+  <div id="header"></div>
+  
+  <!-- CONTENIDO -->
+  <main class="container narrow">
+
+    <article class="himno-page">
+    <div class="compositor-header">
+            <!-- Imagen principal -->
+        <div id="compositor-imagen" class="compositor-imagen"></div>
+
+            <!-- Títulos -->
+        <div class="compositor-info">
+            <h1 id="compositor-nombre" class="himno-title"></h1>
+            <h3 class="compositor-edad">
+                <span id="compositor-fecha_nacimiento"></span> - <span id="compositor-fecha_fallecimiento"></span>
+            </h3>
+        </div>
+    </div>
+
+      <!-- Secciones -->
+      
+        <section class="himno-historia">
+        <!-- Columna principal -->
+        
+          <!-- Columna lateral -->
+                  
+          <aside class="himno-aside himno-ficha">
+            <h2 class="aside-title">Himnos relacionados</h2>
+
+            <ul class="himnos-lista" id="lista-himnos-compositor">
+              <!-- JS inserta aquí -->
+            </ul>
+          </aside>
+
+          <div id="compositor-historia" class="himno-content">
+            <!-- historia desde JS -->
+          </div>
+
+      </section>
+
+    </article>
+
+  </main>
+
+  <!-- FOOTER -->
+<div id="footer"></div>
+
+
+
+  <!-- Scripts -->
+  <script src="assets/js/include.js"></script>
+  <script src="assets/data/himnos.js"></script>
+  <script src="assets/js/himno.js"></script>
+  <script src="assets/data/compositores.js"></script>
+  <script src="assets/js/compositor.js"></script>
+
+</body>
+</html>
+

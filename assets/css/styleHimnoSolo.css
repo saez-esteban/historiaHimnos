@@ -1,0 +1,244 @@
+  /* =========================
+     Página individual del himno
+     ========================= */
+     .himno-page {
+        background: #ffffff;
+        border-radius: 0.5rem;
+        overflow: hidden;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      }
+      
+      .himno-hero {
+        height: 500px;
+        background-size: cover;
+        background-position: center 70%;
+        position: relative;
+      }
+    
+      .himno-hero::after {
+        content: "";
+        position: absolute;
+        inset: 0; 
+        background: linear-gradient(
+          to bottom,
+          rgba(255, 255, 255, 0) 50%,
+          rgba(255, 255, 255, 0.25) 60%,
+          rgba(255, 255, 255, 0.5) 70%, 
+          rgba(255, 255, 255, 0.75) 80%, 
+          rgba(255,255,255,1) 100%
+        );
+      }
+      
+      
+      .himno-title {
+        font-size: 3rem;
+        font-weight: 900;
+        margin: 0 1.5rem 0.5rem;
+      }
+      
+      .himno-content {
+      padding: 0 2rem 2.5rem;
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: #374151;
+    }
+    
+    .himno-content h3 {
+    margin-top: 1.5rem;
+    }
+    
+    .himno-content p {
+      margin-bottom: 1rem;
+      }
+
+    p em {
+      font-style: italic;
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+  }
+    
+    /* Layout de dos columnas */
+    .himno-layout {
+      display: grid;
+      grid-template-columns: 2fr 1.5fr;
+      gap: 1.5rem;
+      padding: 1.0rem;
+    }
+    
+    /* Columna principal */
+    .himno-main {
+      min-width: 0;
+    }
+    
+    /* Columna lateral */
+    .himno-aside {
+      background: #f9fafb;
+      border-radius: 0.75rem;
+      padding: 1rem;
+      border: 1px solid #e5e7eb;
+    }
+
+    .aside-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: #2f3643;
+    }
+    
+    .aside-text {
+      font-size: 1rem;
+      line-height: 1.6;
+      font-weight: 500;
+      color: #303030;
+      margin-bottom: 1rem;
+      text-decoration: none;
+    }
+
+    .himno-ficha {
+      float: right;
+      width: 32%;
+      margin: 0 0 0rem 1rem;
+    }
+
+    .himno-aside a {
+      color: var(--primary);
+      font-weight: 500;
+      text-decoration: none;
+      color: #303030;
+    }
+    
+    .himno-aside a:hover {
+      color: var(--text-muted);
+    }
+    
+    /* Para que la sección "limpie" el float */
+    .himno-historia::after {
+      content: "";
+      display: block;
+      clear: both;
+    }
+    
+    /* Meta */
+    .himno-meta {
+      margin: 0 2rem 1.5rem;
+      
+      color: #424242;
+    }
+
+    .himno-meta h2{
+      margin: 0 2rem 1.5rem;
+      font-size: 3rem;
+      color: #424242;
+    }
+
+    .himno-meta h3{
+      margin: 0 2rem 1.5rem;
+      font-size: 1.95rem;
+      font-weight: 700;
+      color: #424242;
+    }
+
+    .himno-meta a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+      color: #4b5563;
+    }
+    
+    .himno-meta a:hover {
+      color: var(--bg-light);
+    }
+    
+
+    /*Seccion para la letra del himno*/
+    
+    .letra-texto p {
+      margin: 0.02rem 0;
+      line-height: 1.7;
+      font-size: 0.85rem;
+    }
+
+
+    .himno-letras {
+      padding: 2rem;
+      border-top: 1px solid #e5e7eb;
+      margin-top: 1rem;
+    }
+
+    .himno-section-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    /* Grilla de letras */
+    .letras-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    /* Cada versión */
+    .letra-col {
+      background: #f9fafb;
+      border-radius: 0.75rem;
+      padding: 1.5rem;
+      font-size: 1rem;
+      line-height: 1.8;
+    }
+
+    .letra-col h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+
+    .letra-seccion {
+      font-weight: 700;
+      margin-top: rem;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+    }
+
+    .letra-col p {
+      margin-bottom: 0.1rem;
+      line-height: 1.7;
+    }
+
+    .estrofa-separador {
+      height: 1.2rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+    .letras-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .himno-layout {
+      grid-template-columns: 1fr;
+    }
+
+    .himno-aside {
+      width: 100%;
+    }
+
+      .himno-ficha {
+      float: none;
+      width: 100%;
+      margin: 1rem 0;
+    }
+    .himno-hero {
+      height: 250px;
+    }
+
+    .himno-title {
+      font-size: 1.8rem;
+    }
+}
+        
+    

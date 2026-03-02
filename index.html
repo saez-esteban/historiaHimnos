@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historia de Himnos</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/logo_historiaHimnos_byn_sinFondo.png">
+
+  <!-- Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <div class="site-bgHOME">
+
+    <div id="header"></div>
+
+    <main class="container">
+
+      <!-- HIMNO DEL DÍA -->
+      <a id="himno-del-dia-link" class="featured">
+        <div class="featured-image" id="himno-dia-imagen"></div>
+        <div class="featured-content">
+          <span class="section-eyebrow">Himno del día</span>
+          <h2 class="featured-title" id="himno-dia-titulo"></h2>
+          <p class="featured-text" id="himno-dia-texto"></p>
+        </div>
+      </a>
+
+
+      <!-- SECCIÓN HIMNOS -->
+      <section class="section">
+        <div class="section-header">
+          <h2>Himnos</h2>
+          <a href="seccionHimnos.html">Ver todos</a>
+        </div>
+
+        <div class="card-grid" id="lista-himnos"></div>
+      </section>
+
+
+      <!-- SECCIÓN COMPOSITORES -->
+      <section class="section">
+        <div class="section-header">
+          <h2>Escritores y Compositores</h2>
+          <a href="seccionCompositores.html">Ver todos</a>
+        </div>
+        <div class="card-grid" id="lista-compositores"></div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+
+    <script src="assets/js/include.js"></script>
+
+    <script src="assets/data/himnos.js"></script>
+    <script src="assets/js/himnodeldia.js"></script>
+    <script src="assets/js/home_himnos.js"></script>
+    <script src="assets/data/compositores.js"></script>
+    <script src="assets/data/letra_himnos.js"></script>
+    <script src="assets/js/home_compositores.js"></script>
+    <script src="assets/js/search.js"></script>
+  </div>
+
+</body>
+
+</html>

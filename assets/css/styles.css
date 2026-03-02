@@ -1,0 +1,517 @@
+/* =========================
+   Variables base
+   ========================= */
+   :root {
+    --primary: #e7a52a;
+    --bg-light: #c4c4c4;
+    --text-dark: #111318;
+    --text-muted: #6b7280;
+  }
+  
+  /* =========================
+     Reset básico
+     ========================= */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* =========================
+     Body y fondo
+     ========================= */
+  body {
+    font-family: "Be Vietnam Pro", sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+    
+  }
+  
+  /* Fondo general con imagen */
+  .site-bgHOME {
+    min-height: 100vh;
+    background-image: url("../images/fondoTransparente.png");   
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: 80px;
+  }
+  
+  .site-bg {
+    min-height: 100vh;
+    background-image: url("../images/fondoTransparente.png");   
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: 20px;
+  }
+
+  .site-bgHOME .header-left a, .site-bgHOME .back-btn, .site-bg .icon-btn, .site-bg .header-search{
+    display: none;
+  }
+  
+  /* =========================
+     Layout
+     ========================= */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+  }
+  
+  .container.narrow {
+    max-width: 1100px;
+  }
+  
+  /* =========================
+     Header
+     ========================= */
+
+  .site-header h1 {
+      all: unset; /* Resetear TODOS los estilos del navegador */
+      font-size: 0.90rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+  }
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    background: #132e35;
+    border-bottom: 0px solid #ddd;
+    color: var(--primary);
+    height: 60px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  }
+
+  .header-left {
+    flex: 0.8;
+    display: flex;
+    align-items: center;
+    gap:2rem;
+    
+}
+
+/*Enlace al home*/
+.header-left a {
+  color: var(--primary);
+  font-weight: 500;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: transform 0.5s ease;
+  flex-shrink: 0;
+  margin-right: 0.2rem;
+  
+}
+
+.header-left a:hover{
+  color: var(--bg-light);
+}
+
+/*BOTON PARA VOLVER A LA PAGINA ANTERIOR*/
+.back-btn {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-weight: 500;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-right: 18rem;
+}
+
+.back-btn:hover {
+  color: var(--bg-light);
+}
+
+/* LOGO EN HEADER */
+.site-logo {
+  height: 40px; 
+  width: auto;
+  display: flex;
+  margin-right: 0.1rem;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+}
+  
+  .icon-btn {
+    background: #f1f1f1;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  /* =========================
+     Eyebrow (Himno del día, etc.)
+     ========================= */
+  .section-eyebrow {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--primary);
+  }
+  
+  /* =========================
+     Featured (Himno del día)
+     ========================= */
+  .featured {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 4rem;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .featured:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 30px rgba(0,0,0,0.15);
+  }
+
+  .featured-image {
+    min-height: 320px;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.5s ease;
+  }
+  
+  .featured:hover .featured-image {
+    transform: scale(1.05);
+  }
+  
+  .featured-content {
+    padding: 3rem;
+  }
+  
+  .featured-title {
+    font-size: 2.0rem;
+    font-weight: bold;
+    color:rgb(0, 0, 0);
+    margin: 1rem 0;
+  }
+  
+  .featured-text {
+    font-size: 1.0rem;
+    color: #555;
+  }
+  
+  .primary-btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    background: var(--primary);
+    color: #ffffff;
+    padding: 0.75rem 2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  
+/* =========================
+   Buscador en header
+   ========================= */
+
+   .header-search {
+    position: relative;
+  }
+  
+  #search-input {
+    padding: 0.45rem 0.75rem;
+    border-radius: 6px;
+    border: none;
+    font-size: 0.9rem;
+    width: 450px;
+  }
+  
+  #search-input:focus {
+    outline: none;
+  }
+  
+  /* Resultados */
+  .search-results {
+    position: absolute;
+    top: 110%;
+    right: 0;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 2000;
+  }
+  
+  .search-results a {
+    display: block;
+    padding: 0.6rem 0.8rem;
+    text-decoration: none;
+    color: #132e35;
+    font-size: 0.85rem;
+  }
+  
+  .search-results a:hover {
+    background: #f3f4f6;
+  }
+  
+  .search-results .muted {
+    padding: 0.6rem 0.8rem;
+    color: #6b7280;
+    font-size: 0.8rem;
+  }
+  
+  /* =========================
+     Secciones
+     ========================= */
+
+  .section {
+    margin-bottom: 4rem;
+  }
+  
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    
+  }
+  
+  .section-header h2 {
+    font-size: 2rem;
+  }
+  
+  .section-header a {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: color 1s ease;
+  }
+
+  .section-header a:hover{
+    transform: scale(1.05);
+}
+
+  
+  /* =========================
+     Grid de tarjetas
+     ========================= */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+  }
+  
+  /* =========================
+     Tarjetas de himnos
+     ========================= */
+  .himno-card {
+    display: block;
+    background: #ffffffc4;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .himno-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 30px rgba(0,0,0,0.15);
+  }
+  
+  .himno-card-image {
+    height: 14rem;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.5s ease;
+  }
+  
+  .himno-card:hover .himno-card-image {
+    transform: scale(1.05);
+  }
+  
+  .himno-card-content {
+    padding: 1.5rem;
+  }
+  
+  .himno-card-eyebrow {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--primary);
+  }
+  
+  .himno-card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0.5rem 0 0.75rem;
+  }
+  
+  .himno-card-text {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+  }
+  
+   
+  /* =========================
+     buscador y grid para seccionHimnos
+     ========================= */
+  
+  .himnos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); /*280-3 columnas, 220-4 columnas*/
+    gap: 1.5rem;
+  }
+
+  .himnos-title{
+    font-size: 1.5 rem;
+    font-weight: 700;
+    margin: 0.3rem 0 0.75rem;
+  }
+  
+  .himnos-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgb(0, 0, 0);
+  }
+  
+  .himnos-autor {
+    font-size: 0.8rem;
+    line-height: 1.6;
+    color: rgb(102, 102, 102);
+  }
+
+  .himnos-search {
+    margin: 1rem 0;
+    text-align: center;
+  }
+  
+ 
+  .himnos-search input {
+    width: 100%;
+    max-width: 500px;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ccc;
+  }
+  .highlight {
+    background-color: #ffe58a;
+    padding: 2px 4px;
+    border-radius: 4px;
+  }
+
+  
+  /* =========================
+     Footer
+     ========================= */
+  .site-footer {
+    background: #232323e6;
+    border-top: 1px solid #ddd;
+    padding: 2rem;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #fdfdfd;
+    position: relative; /* Importante para el posicionamiento absoluto del logo */
+  }
+  
+  .footer-logo {
+    height: 96px;
+    width: auto;
+    margin-bottom: 0rem;
+    opacity: 0.9;
+    /*display: flex;
+
+    margin-right: 0.1rem;
+    margin-left: 8rem;*/
+    position: absolute;
+    left: 8rem; 
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .site-footer a{
+    color: var(--primary);
+    font-weight: 500;
+    font-size: 1.2rem;
+    margin-right: 2rem;
+    text-decoration: none;
+    transition: color 1s ease;
+  }
+  .site-footer a:hover{
+    transform: scale(1.05);
+}
+  .site-footer p1{
+    color:#bbbbbb;
+    font-weight: 500;
+    font-size: 0.9em;
+  }
+
+/*Responsive para moviles*/
+
+@media (max-width: 768px) {
+
+  .site-header {
+    padding: 0.8rem 1rem;
+    height: auto;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .header-left {
+    flex: 1 1 100%;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .site-header h1 {
+    font-weight: 500;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+  }
+
+  .back-btn {
+    margin-right: 0; /* eliminar ese 18rem */
+  }
+
+  .header-search {
+    flex: 1 1 100%;
+  }
+
+  #search-input {
+    width: 100%;
+  }
+  /*Targeta himno del dia*/
+  .featured {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-content {
+    padding: 1.5rem;
+  }
+
+  .site-footer {
+    padding: 2rem 1rem;
+  }
+
+  .footer-logo {
+    position: static;
+    transform: none;
+    display: block;
+    margin: 0 auto 1rem auto;
+  }
+}
